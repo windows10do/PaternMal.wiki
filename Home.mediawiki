@@ -1,0 +1,41 @@
+= Welcome to the PaternMal wiki! =
+'''PaternMal''' is a software for hosting local proxies. For Linux, Unix and Termux.
+
+=== Getting Started ===
+
+'''For Linux/Unix:'''
+<pre>
+sudo apt update -y
+sudo apt install g++ -y
+sudo apt install build-essential -y
+sudo apt install git -y
+g++ --version
+git --version
+git clone https://github.com/windows10do/PaternMal.git
+cd PaternMal
+sh paternmal-install.sh
+paternmal --help
+</pre>
+
+'''For Termux:'''
+<pre>
+sh
+pkg update -y && pkg upgrade -y
+pkg install clang -y
+pkg install git -y
+g++ --version
+git --version
+git clone https://github.com/windows10do/PaternMal.git
+cd PaternMal
+sh paternmal-install.sh
+paternmal --help
+</pre>
+
+=== Example proxy server (pre-added) ===
+<pre>
+paternmal .paternmal
+</pre>
+
+=== <span style="color:red;">NOTES, EXTREMELY IMPORTANT</span> ===
+* Hosting from [http://localhost:8080 :8080]
+* May not be usable in VPNs
