@@ -21,6 +21,7 @@ sh paternmal-install.sh uninstall
 sh paternmal-install.sh
 rm -rf ~/.paternmal
 mv ~/backup/.paternmal ~/.paternmal
+source ~/.bashrc
 paternmal --help
 ```
 then repeat these steps.
