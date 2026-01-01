@@ -1,1 +1,1 @@
-_Markdown-powered_
+© 2026 windows10do
