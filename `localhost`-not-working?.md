@@ -23,4 +23,4 @@ rm -rf ~/.paternmal
 mv ~/backup/.paternmal ~/.paternmal
 paternmal --help
 ```
-then repeat these steps
+then repeat these steps.
